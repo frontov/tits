@@ -1,0 +1,8 @@
+/.godot/
+/.import/
+/dist/
+/node_modules/
+/*.tmp
+*.translation
+export_presets.cfg
+
